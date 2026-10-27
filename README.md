@@ -12,7 +12,7 @@ The ZS-STO dataset constructed in this work is available for download:
 
 Dataset: ZS-STO
 
-Download Link: [Baidu Netdisk](https://pan.baidu.com/s/1Fl0EhRk9qO9_pRtvC7abng?pwd=qwer)
+Download Link: [Baidu Netdisk](https://pan.baidu.com/s/1Nufd-xK4Na-KKKTnXFzU2A?pwd=qwer)
 
 Acknowledgements
 
