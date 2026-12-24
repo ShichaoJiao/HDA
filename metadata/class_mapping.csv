@@ -1,0 +1,38 @@
+﻿modelnet_class,role,imagenet_synset,imagenet_index_0based,imagenet_name,archive_class_images,selected_images,unique_sha256_evidence,train,test_SBSR,test_ZS_SBSR
+airplane,seen,n02690373,404,airliner,51,51,37,41,10,0
+bathtub,seen,n02808440,435,"bathtub, bathing tub, bath, tub",51,51,43,41,10,0
+bed,seen,n03388549,564,four-poster,51,51,49,41,10,0
+bench,seen,n03891251,703,park bench,51,51,51,41,10,0
+bookshelf,seen,n02870880,453,bookcase,51,51,49,41,10,0
+bottle,seen,n03983396,737,"pop bottle, soda bottle",51,51,51,41,10,0
+bowl,seen,n04263257,809,soup bowl,51,51,47,41,10,0
+car,seen,n02814533,436,"beach wagon, station wagon, wagon, estate car, beach waggon, station waggon, waggon",51,51,37,41,10,0
+chair,seen,n02791124,423,barber chair,51,51,51,41,10,0
+cone,seen,n07614500,928,"ice cream, icecream",51,51,50,41,10,0
+cup,seen,n07930864,968,cup,51,51,48,41,10,0
+curtain,seen,n04209239,794,shower curtain,51,51,51,41,10,0
+desk,seen,n03179701,526,desk,51,51,51,41,10,0
+door,seen,n04239074,799,sliding door,51,51,51,41,10,0
+dresser,seen,n03018349,495,"china cabinet, china closet",50,50,48,41,9,0
+flower_pot,seen,n03991062,738,"pot, flowerpot",51,51,50,41,10,0
+guitar,seen,n02676566,402,acoustic guitar,51,51,49,41,10,0
+keyboard,seen,n03085013,508,"computer keyboard, keypad",51,51,42,41,10,0
+lamp,seen,n03637318,619,"lampshade, lamp shade",51,51,48,41,10,0
+laptop,seen,n03642806,620,"laptop, laptop computer",51,51,51,41,10,0
+mantel,seen,n03347037,556,"fire screen, fireguard",51,51,13,41,10,0
+monitor,seen,n03782006,664,monitor,51,51,38,41,10,0
+night_stand,seen,n03016953,493,"chiffonier, commode",50,49,47,40,9,0
+person,seen,n03763968,652,military uniform,51,51,51,41,10,0
+piano,seen,n03452741,579,"grand piano, grand",51,51,50,41,10,0
+plant,seen,n12620546,989,"hip, rose hip, rosehip",51,51,51,41,10,0
+radio,seen,n04041544,754,"radio, wireless",51,51,47,41,10,0
+range_hood,seen,n04330267,827,stove,51,51,51,41,10,0
+sink,seen,n04553703,896,"washbasin, handbasin, washbowl, lavabo, wash-hand basin",51,51,50,41,10,0
+sofa,seen,n04344873,831,"studio couch, day bed",51,51,51,41,10,0
+stairs,unseen,n02788148,421,"bannister, banister, balustrade, balusters, handrail",51,51,51,0,0,51
+stool,unseen,n03376595,559,folding chair,50,50,50,0,0,50
+table,unseen,n03201208,532,"dining table, board",50,50,50,0,0,50
+tent,unseen,n03792972,672,mountain tent,51,51,51,0,0,51
+toilet,unseen,n04447861,861,toilet seat,51,51,51,0,0,51
+vase,unseen,n04522168,883,vase,50,50,50,0,0,50
+wardrobe,unseen,n04550184,894,"wardrobe, closet, press",51,51,51,0,0,51
