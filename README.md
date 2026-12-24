@@ -108,8 +108,6 @@ The mapping includes direct semantic matches (e.g., `desk`), finer-grained sourc
 
 </details>
 
-## Manifests and audit notes
 
-- [Category mapping (CSV)](metadata/class_mapping.csv) lists the source synset and sketch counts by target category and split.
-- [Sketch manifest (CSV)](metadata/sketch_provenance.csv) lists destination paths, recovered source paths, split identifiers, and SHA-256 hashes. [Shape manifest (CSV)](metadata/shape_samples.csv) lists model IDs, split identifiers, destination paths, and view counts.
-- The main seen and unseen splits have disjoint target categories, source synsets, and exact sketch contents. The seen training and test sets share 20 groups of byte-identical sketches. The counts above refer to files. See the [duplicate report](metadata/duplicate_sketches.csv) and [audit summary](metadata/audit_summary.json).
+
+
