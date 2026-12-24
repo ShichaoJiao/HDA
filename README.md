@@ -109,5 +109,5 @@ The mapping includes direct semantic matches (e.g., `desk`), finer-grained sourc
 </details>
 
 
-sample manifest (CSV) contains one row per sketch or 3D model in the main splits. Use `sample_id` as the unique row identifier and `split_id` and `modality` to select samples. File paths are relative to the dataset root, and `source_path` is relative to the ImageNet-Sketch archive. Modality-specific fields are blank where they do not apply.
+sample manifest (CSV) contains one row per sketch or 3D model in the main splits. Use `sample_id` as the unique row identifier and `split_id` and `modality` to select samples. 
 
